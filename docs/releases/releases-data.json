@@ -1,0 +1,408 @@
+{
+  "generated_at": "2026-12-06T11:00:52Z",
+  "products": [
+    {
+      "id": "winnow",
+      "label": "Winnow",
+      "repo": "Winnow",
+      "changelog": "https://github.com/BiosSystem/Winnow/releases",
+      "cli": {
+        "title": "Run via PowerShell (Windows 11)",
+        "badge": "PowerShell",
+        "notice": "Backs up registry before applying changes and supports full rollback via -Undo.",
+        "blocks": [
+          {
+            "title": "Dry Run (Preview Changes)",
+            "cmd": "powershell -ExecutionPolicy Bypass -File .\\Winnow-Standalone.ps1 -DryRun"
+          },
+          {
+            "title": "Undo Previously Applied Features",
+            "cmd": "powershell -ExecutionPolicy Bypass -File .\\Winnow-Standalone.ps1 -Undo"
+          }
+        ]
+      },
+      "releases": [
+        {
+          "tag": "v4.4.4",
+          "name": "Winnow v4.4.4",
+          "date": "2026-10-17",
+          "url": "https://github.com/BiosSystem/Winnow/releases/tag/v4.4.4",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "Winnow-Standalone.ps1",
+              "size": 1539710,
+              "url": "https://github.com/BiosSystem/Winnow/releases/download/v4.4.4/Winnow-Standalone.ps1"
+            },
+            {
+              "name": "Winnow-v4.4.4.zip",
+              "size": 1187882,
+              "url": "https://github.com/BiosSystem/Winnow/releases/download/v4.4.4/Winnow-v4.4.4.zip"
+            }
+          ]
+        },
+        {
+          "tag": "v4.4.3",
+          "name": "Winnow v4.4.3",
+          "date": "2026-10-17",
+          "url": "https://github.com/BiosSystem/Winnow/releases/tag/v4.4.3",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "Winnow-Standalone.ps1",
+              "size": 1539242,
+              "url": "https://github.com/BiosSystem/Winnow/releases/download/v4.4.3/Winnow-Standalone.ps1"
+            },
+            {
+              "name": "Winnow-v4.4.3.zip",
+              "size": 1187357,
+              "url": "https://github.com/BiosSystem/Winnow/releases/download/v4.4.3/Winnow-v4.4.3.zip"
+            }
+          ]
+        },
+        {
+          "tag": "v4.4.2",
+          "name": "Winnow v4.4.2",
+          "date": "2026-10-17",
+          "url": "https://github.com/BiosSystem/Winnow/releases/tag/v4.4.2",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "Winnow-Standalone.ps1",
+              "size": 1539058,
+              "url": "https://github.com/BiosSystem/Winnow/releases/download/v4.4.2/Winnow-Standalone.ps1"
+            },
+            {
+              "name": "Winnow-v4.4.2.zip",
+              "size": 1187067,
+              "url": "https://github.com/BiosSystem/Winnow/releases/download/v4.4.2/Winnow-v4.4.2.zip"
+            }
+          ]
+        },
+        {
+          "tag": "v4.4.1",
+          "name": "Winnow v4.4.1",
+          "date": "2026-10-17",
+          "url": "https://github.com/BiosSystem/Winnow/releases/tag/v4.4.1",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "Winnow-Standalone.ps1",
+              "size": 1539022,
+              "url": "https://github.com/BiosSystem/Winnow/releases/download/v4.4.1/Winnow-Standalone.ps1"
+            },
+            {
+              "name": "Winnow-v4.4.1.zip",
+              "size": 1186878,
+              "url": "https://github.com/BiosSystem/Winnow/releases/download/v4.4.1/Winnow-v4.4.1.zip"
+            }
+          ]
+        },
+        {
+          "tag": "v4.4.0",
+          "name": "Winnow v4.4.0",
+          "date": "2026-10-17",
+          "url": "https://github.com/BiosSystem/Winnow/releases/tag/v4.4.0",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "Winnow-Standalone.ps1",
+              "size": 1536798,
+              "url": "https://github.com/BiosSystem/Winnow/releases/download/v4.4.0/Winnow-Standalone.ps1"
+            },
+            {
+              "name": "Winnow-v4.4.0.zip",
+              "size": 1184222,
+              "url": "https://github.com/BiosSystem/Winnow/releases/download/v4.4.0/Winnow-v4.4.0.zip"
+            }
+          ]
+        },
+        {
+          "tag": "v4.3.1",
+          "name": "Winnow v4.3.1",
+          "date": "2026-09-24",
+          "url": "https://github.com/BiosSystem/Winnow/releases/tag/v4.3.1",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "Winnow-Standalone.ps1",
+              "size": 1530778,
+              "url": "https://github.com/BiosSystem/Winnow/releases/download/v4.3.1/Winnow-Standalone.ps1"
+            },
+            {
+              "name": "Winnow-v4.3.1.zip",
+              "size": 1176065,
+              "url": "https://github.com/BiosSystem/Winnow/releases/download/v4.3.1/Winnow-v4.3.1.zip"
+            }
+          ]
+        },
+        {
+          "tag": "v4.3.0",
+          "name": "Winnow v4.3.0",
+          "date": "2026-09-23",
+          "url": "https://github.com/BiosSystem/Winnow/releases/tag/v4.3.0",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "Winnow-Standalone.ps1",
+              "size": 1530774,
+              "url": "https://github.com/BiosSystem/Winnow/releases/download/v4.3.0/Winnow-Standalone.ps1"
+            },
+            {
+              "name": "Winnow-v4.3.0.zip",
+              "size": 1175724,
+              "url": "https://github.com/BiosSystem/Winnow/releases/download/v4.3.0/Winnow-v4.3.0.zip"
+            }
+          ]
+        },
+        {
+          "tag": "v4.2.3",
+          "name": "Winnow v4.2.3",
+          "date": "2026-09-18",
+          "url": "https://github.com/BiosSystem/Winnow/releases/tag/v4.2.3",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "Winnow-Standalone.ps1",
+              "size": 1528034,
+              "url": "https://github.com/BiosSystem/Winnow/releases/download/v4.2.3/Winnow-Standalone.ps1"
+            },
+            {
+              "name": "Winnow-v4.2.3.zip",
+              "size": 1168911,
+              "url": "https://github.com/BiosSystem/Winnow/releases/download/v4.2.3/Winnow-v4.2.3.zip"
+            }
+          ]
+        },
+        {
+          "tag": "v4.2.2",
+          "name": "Winnow v4.2.2",
+          "date": "2026-09-18",
+          "url": "https://github.com/BiosSystem/Winnow/releases/tag/v4.2.2",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "Winnow-Standalone.ps1",
+              "size": 1527250,
+              "url": "https://github.com/BiosSystem/Winnow/releases/download/v4.2.2/Winnow-Standalone.ps1"
+            },
+            {
+              "name": "Winnow-v4.2.2.zip",
+              "size": 1167936,
+              "url": "https://github.com/BiosSystem/Winnow/releases/download/v4.2.2/Winnow-v4.2.2.zip"
+            }
+          ]
+        },
+        {
+          "tag": "v4.2.1",
+          "name": "Winnow v4.2.1",
+          "date": "2026-09-18",
+          "url": "https://github.com/BiosSystem/Winnow/releases/tag/v4.2.1",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "Winnow-Standalone.ps1",
+              "size": 1527102,
+              "url": "https://github.com/BiosSystem/Winnow/releases/download/v4.2.1/Winnow-Standalone.ps1"
+            },
+            {
+              "name": "Winnow-v4.2.1.zip",
+              "size": 1167681,
+              "url": "https://github.com/BiosSystem/Winnow/releases/download/v4.2.1/Winnow-v4.2.1.zip"
+            }
+          ]
+        },
+        {
+          "tag": "v4.2.0",
+          "name": "Winnow v4.2.0",
+          "date": "2026-09-17",
+          "url": "https://github.com/BiosSystem/Winnow/releases/tag/v4.2.0",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "Winnow-Standalone.ps1",
+              "size": 2401022,
+              "url": "https://github.com/BiosSystem/Winnow/releases/download/v4.2.0/Winnow-Standalone.ps1"
+            },
+            {
+              "name": "Winnow-v4.2.0.zip",
+              "size": 1822357,
+              "url": "https://github.com/BiosSystem/Winnow/releases/download/v4.2.0/Winnow-v4.2.0.zip"
+            }
+          ]
+        },
+        {
+          "tag": "v4.1.0",
+          "name": "Winnow v4.1.0",
+          "date": "2026-09-13",
+          "url": "https://github.com/BiosSystem/Winnow/releases/tag/v4.1.0",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "Winnow-Standalone.ps1",
+              "size": 2387682,
+              "url": "https://github.com/BiosSystem/Winnow/releases/download/v4.1.0/Winnow-Standalone.ps1"
+            },
+            {
+              "name": "Winnow-v4.1.0.zip",
+              "size": 1812524,
+              "url": "https://github.com/BiosSystem/Winnow/releases/download/v4.1.0/Winnow-v4.1.0.zip"
+            }
+          ]
+        },
+        {
+          "tag": "v4.0.1",
+          "name": "Winnow v4.0.1",
+          "date": "2026-09-12",
+          "url": "https://github.com/BiosSystem/Winnow/releases/tag/v4.0.1",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "Winnow-Standalone.ps1",
+              "size": 2380238,
+              "url": "https://github.com/BiosSystem/Winnow/releases/download/v4.0.1/Winnow-Standalone.ps1"
+            },
+            {
+              "name": "Winnow-v4.0.1.zip",
+              "size": 1806474,
+              "url": "https://github.com/BiosSystem/Winnow/releases/download/v4.0.1/Winnow-v4.0.1.zip"
+            }
+          ]
+        },
+        {
+          "tag": "v4.0.0",
+          "name": "Winnow v4.0.0",
+          "date": "2026-09-11",
+          "url": "https://github.com/BiosSystem/Winnow/releases/tag/v4.0.0",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "Winnow-Standalone.ps1",
+              "size": 3397102,
+              "url": "https://github.com/BiosSystem/Winnow/releases/download/v4.0.0/Winnow-Standalone.ps1"
+            },
+            {
+              "name": "Winnow-v4.0.0.zip",
+              "size": 2568235,
+              "url": "https://github.com/BiosSystem/Winnow/releases/download/v4.0.0/Winnow-v4.0.0.zip"
+            }
+          ]
+        },
+        {
+          "tag": "v3.5.0",
+          "name": "WinSwift v3.5.0",
+          "date": "2026-09-09",
+          "url": "https://github.com/BiosSystem/Winnow/releases/tag/v3.5.0",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "WinSwift-Standalone.ps1",
+              "size": 3397276,
+              "url": "https://github.com/BiosSystem/Winnow/releases/download/v3.5.0/WinSwift-Standalone.ps1"
+            },
+            {
+              "name": "WinSwift-v3.5.0.zip",
+              "size": 2568058,
+              "url": "https://github.com/BiosSystem/Winnow/releases/download/v3.5.0/WinSwift-v3.5.0.zip"
+            }
+          ]
+        },
+        {
+          "tag": "v3.4.0",
+          "name": "WinSwift v3.4.0",
+          "date": "2026-09-06",
+          "url": "https://github.com/BiosSystem/Winnow/releases/tag/v3.4.0",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "WinSwift-Standalone.ps1",
+              "size": 3359304,
+              "url": "https://github.com/BiosSystem/Winnow/releases/download/v3.4.0/WinSwift-Standalone.ps1"
+            },
+            {
+              "name": "WinSwift-v3.4.0.zip",
+              "size": 2538056,
+              "url": "https://github.com/BiosSystem/Winnow/releases/download/v3.4.0/WinSwift-v3.4.0.zip"
+            }
+          ]
+        },
+        {
+          "tag": "v3.3.0",
+          "name": "WinSwift v3.3.0",
+          "date": "2026-08-22",
+          "url": "https://github.com/BiosSystem/Winnow/releases/tag/v3.3.0",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "WinSwift-Standalone.ps1",
+              "size": 1283348,
+              "url": "https://github.com/BiosSystem/Winnow/releases/download/v3.3.0/WinSwift-Standalone.ps1"
+            },
+            {
+              "name": "WinSwift-v3.3.0.zip",
+              "size": 971095,
+              "url": "https://github.com/BiosSystem/Winnow/releases/download/v3.3.0/WinSwift-v3.3.0.zip"
+            }
+          ]
+        },
+        {
+          "tag": "v3.2.0",
+          "name": "v3.2.0",
+          "date": "2026-08-14",
+          "url": "https://github.com/BiosSystem/Winnow/releases/tag/v3.2.0",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "WinSwift-Standalone.ps1",
+              "size": 1275851,
+              "url": "https://github.com/BiosSystem/Winnow/releases/download/v3.2.0/WinSwift-Standalone.ps1"
+            },
+            {
+              "name": "WinSwift-v3.2.0.zip",
+              "size": 964843,
+              "url": "https://github.com/BiosSystem/Winnow/releases/download/v3.2.0/WinSwift-v3.2.0.zip"
+            }
+          ]
+        },
+        {
+          "tag": "v3.1.0",
+          "name": "WinSwift v3.1.0",
+          "date": "2026-07-25",
+          "url": "https://github.com/BiosSystem/Winnow/releases/tag/v3.1.0",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "WinSwift-Standalone.ps1",
+              "size": 1273067,
+              "url": "https://github.com/BiosSystem/Winnow/releases/download/v3.1.0/WinSwift-Standalone.ps1"
+            },
+            {
+              "name": "WinSwift-v3.1.0.zip",
+              "size": 964289,
+              "url": "https://github.com/BiosSystem/Winnow/releases/download/v3.1.0/WinSwift-v3.1.0.zip"
+            }
+          ]
+        },
+        {
+          "tag": "v2.4.0",
+          "name": "WinSwift v2.4.0",
+          "date": "2026-07-11",
+          "url": "https://github.com/BiosSystem/Winnow/releases/tag/v2.4.0",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "WinSwift-Standalone.ps1",
+              "size": 1253271,
+              "url": "https://github.com/BiosSystem/Winnow/releases/download/v2.4.0/WinSwift-Standalone.ps1"
+            },
+            {
+              "name": "WinSwift-v2.4.0.zip",
+              "size": 948284,
+              "url": "https://github.com/BiosSystem/Winnow/releases/download/v2.4.0/WinSwift-v2.4.0.zip"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
