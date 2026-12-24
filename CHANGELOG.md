@@ -8,6 +8,7 @@ Follow [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and [Semantic Ve
 
 ### Added
 
+- Releases archive page under `docs/releases/`. (#145)
 - 23 more apps can be removed: Windows App and Surface, plus OEM software from Acer, ASUS (GlideX, ScreenXpert), HP (OMEN Gaming Hub), Lenovo (Smart Appearance), LG, MSI (MSI Center, MSI Center Pro) and Samsung (Bixby, Flow, Gallery, Notes, Quick Share, SmartThings and others). The OEM preset includes the new OEM apps. Names and descriptions follow upstream's, which match the names Windows shows.
 
 ### Changed
