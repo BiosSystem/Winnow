@@ -72,8 +72,6 @@ For a fuller, sourced comparison against O&O ShutUp10++, Chris Titus WinUtil, an
 
 ---
 
----
-
 ## 🛡️ Windows 11 24H2 / 25H2 Compatibility Matrix
 
 <p align="center">
@@ -294,6 +292,16 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\Winnow.ps1 -CLI -Silen
 `-Undo` accepts the 90 of 115 features that declare an undo registry file or have a dedicated undo routine. Anything else is rejected rather than reported as reverted.
 
 Use `-SkipExplorerRestart` to defer the Explorer restart. Use `-NoAutoRollback` to keep a failed run in place for inspection. Use `-SkipRegistryBackup` only in controlled disposable environments, and note that it disables automatic rollback.
+
+---
+
+## More from Bios System
+
+Current and earlier versions of Winnow are on the [downloads page](https://bios-system.net/s/repo-winnow-downloads).
+
+[Bios System](https://bios-system.net/s/repo-winnow-site) also makes Hallpazz (production access that ends by itself),
+Mergepazz (pull request reviews on your own servers, coming soon), Workspace Manager
+(desks, rooms and parking on one floor plan) and Sniplink (short links and QR codes).
 
 ---
 
