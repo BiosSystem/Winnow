@@ -9,19 +9,17 @@ If you've noticed a bug or have a feature request, make sure to check if there's
 
 ## Branching Strategy
 
-Our repository uses a 3-branch strategy:
-- **`master`**: The stable, production-ready branch. Do not commit directly to `master`.
-- **`dev`**: The active development branch. All Pull Requests should be targeted at the `dev` branch.
+- **`master`**: The main branch. Releases are tagged here, and all Pull Requests go to it. Do not commit directly to `master`.
 - **`classic`**: A historical archive branch representing the original un-refactored fork.
 
 ## Pull Requests
 
-1. Fork the repo and create your branch from `dev`.
+1. Fork the repo and create your branch from `master`.
 2. If you've added code that should be tested, add tests.
 3. If you've changed APIs or features, update the documentation.
 4. Ensure the script still works correctly (e.g. running `build.ps1` to bundle).
 5. Ensure your code follows the existing style and conventions.
-6. Open your Pull Request against the `dev` branch.
+6. Open your Pull Request against the `master` branch.
 
 ## Code Style
 
